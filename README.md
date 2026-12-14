@@ -15,7 +15,7 @@ Projeto final do Onboarding LIPAI (FACOM/UFU) — Paulo de Melo Borges.
 ## Estrutura
 
 ```
-notebooks/    Etapa 1 (classificação), 1b (sensibilidade da normalização), 2 (segmentação), 3 (classificação guiada)
+notebooks/    Etapa 1 (classificação), 2 (segmentação), 3 (classificação guiada)
 dados/        splits.csv (divisão 70/15/15 fixa), imagens excluídas, inventário, teste limpo e duplicatas
 planilhas/    P1_classificacao, P2_segmentacao, P3_guiada, P4_por_imagem (.xlsx e .csv)
 resultados/   tabelas do artigo, configurações (.json) e figuras de cada etapa
