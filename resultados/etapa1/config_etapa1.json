@@ -1,0 +1,19 @@
+{
+  "modelo": "convnext_atto.d2_in1k",
+  "regime": "transfer",
+  "tamanho_entrada": 224,
+  "batch_size": 32,
+  "max_epocas": 50,
+  "paciencia": 10,
+  "lr_cabeca": 0.0001,
+  "lr_backbone": 1e-05,
+  "weight_decay": 0.01,
+  "normalizacao": "treino",
+  "augmentation": "flip horizontal p=0.5; rota\u00e7\u00e3o \u00b115\u00b0; brilho e contraste \u00b10.2",
+  "sementes": [
+    0,
+    1,
+    2
+  ],
+  "num_workers": 2
+}

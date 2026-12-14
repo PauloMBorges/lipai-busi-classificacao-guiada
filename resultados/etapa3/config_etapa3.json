@@ -1,0 +1,81 @@
+{
+  "classificador": {
+    "modelo": "convnext_atto.d2_in1k",
+    "regime": "transfer",
+    "tamanho_entrada": 224,
+    "batch_size": 32,
+    "max_epocas": 50,
+    "paciencia": 10,
+    "lr_cabeca": 0.0001,
+    "lr_backbone": 1e-05,
+    "weight_decay": 0.01,
+    "normalizacao": "treino",
+    "augmentation": "flip horizontal p=0.5; rotação ±15°; brilho e contraste ±0.2",
+    "sementes": [
+      0,
+      1,
+      2
+    ],
+    "num_workers": 2
+  },
+  "pesos_classe": {
+    "normal": 1.949821,
+    "benigna": 0.594536,
+    "maligna": 1.242009
+  },
+  "regra_recorte": {
+    "caixa": "envolve todas as regiões da máscara",
+    "margem": 0.15,
+    "margem_referencia": "largura/altura da própria caixa, por lado",
+    "limite": "bordas da imagem",
+    "tamanho": [
+      224,
+      224
+    ],
+    "mascara_vazia": "imagem inteira"
+  },
+  "origem_mascara_treino": "prevista (Etapa 2, mesma semente)",
+  "origem_mascara_validacao": "prevista (Etapa 2, mesma semente)",
+  "origem_mascara_teste": "prevista (Etapa 2, mesma semente); controle: real",
+  "normalizacao": "média e desvio dos recortes de treino de cada semente",
+  "pareamento_sementes": "segmentação s → classificação guiada s → comparação com Etapa 1 s",
+  "teste_limpo": "imagens de teste sem quase duplicata (r ≥ 0.95) no treino/validação",
+  "normalizacao_por_semente": {
+    "0": {
+      "media": [
+        0.3635,
+        0.3635,
+        0.3634
+      ],
+      "desvio": [
+        0.2185,
+        0.2186,
+        0.2185
+      ]
+    },
+    "1": {
+      "media": [
+        0.3648,
+        0.3648,
+        0.3646
+      ],
+      "desvio": [
+        0.2187,
+        0.2187,
+        0.2187
+      ]
+    },
+    "2": {
+      "media": [
+        0.3662,
+        0.3661,
+        0.366
+      ],
+      "desvio": [
+        0.2193,
+        0.2193,
+        0.2193
+      ]
+    }
+  }
+}

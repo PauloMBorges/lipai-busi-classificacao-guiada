@@ -1,0 +1,2 @@
+Modelo,Regime,Parâm. (M),Acur. (%),Acur. bal. (%),F1-macro,Rev. maligna,AUC-ROC maligna,Inferência (ms/img)
+ConvNeXt-Atto,Transfer,3.38,89.7 ± 4.5,92.0 ± 2.6,0.890 ± 0.044,0.978 ± 0.019,0.993 ± 0.001,5.22 ± 0.81

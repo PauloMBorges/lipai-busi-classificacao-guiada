@@ -1,0 +1,7 @@
+{
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "timm": "1.0.31",
+  "dispositivo": "Tesla T4"
+}

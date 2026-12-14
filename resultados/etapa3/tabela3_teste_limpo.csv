@@ -1,0 +1,4 @@
+Entrada,Regime,Acur. (%),F1-macro,Rev. normal,Rev. benigna,Rev. maligna,McNemar p (s0/s1/s2),ΔF1-macro [IC 95 %]
+Imagem inteira (Etapa 1),Transfer,87.0 ± 5.6,0.856 ± 0.052,0.889 ± 0.048,0.803 ± 0.105,0.974 ± 0.022,—,—
+"Recorte, máscara prevista (Etapa 3)",Transfer,80.9 ± 1.4,0.752 ± 0.007,0.472 ± 0.048,0.826 ± 0.026,0.936 ± 0.022,0.118 / 1.000 / 0.118,-0.104 [-0.207; -0.019]
+"Recorte, máscara real (controle)",Transfer,91.1 ± 0.7,0.918 ± 0.012,1.000 ± 0.000,0.856 ± 0.026,0.962 ± 0.038,1.000 / 0.039 / 1.000,+0.061 [+0.006; +0.120]

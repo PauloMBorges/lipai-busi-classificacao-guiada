@@ -1,0 +1,10 @@
+a,b,particao_a,particao_b,classe_a,classe_b,correlacao
+benign/benign (131).png,malignant/malignant (51).png,treino,treino,benigna,maligna,0.9989354315891763
+benign/benign (42).png,malignant/malignant (51).png,treino,treino,benigna,maligna,0.9989276330249104
+benign/benign (399).png,malignant/malignant (93).png,treino,treino,benigna,maligna,0.9987154303413432
+benign/benign (437).png,normal/normal (34).png,treino,treino,benigna,normal,0.9977241523111797
+benign/benign (269).png,normal/normal (1).png,teste,teste,benigna,normal,0.9961889950187275
+benign/benign (85).png,malignant/malignant (52).png,validacao,treino,benigna,maligna,0.9926850231737638
+benign/benign (164).png,malignant/malignant (52).png,treino,treino,benigna,maligna,0.9865057939590332
+benign/benign (333).png,malignant/malignant (77).png,treino,teste,benigna,maligna,0.9803087295945376
+benign/benign (406).png,malignant/malignant (94).png,treino,treino,benigna,maligna,0.977261172870782
